@@ -1,0 +1,7 @@
+* text=auto
+*.sh text eol=lf
+*.cmd text eol=crlf
+*.vbs text eol=crlf
+*.keystore binary
+*.webp binary
+*.png binary

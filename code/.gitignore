@@ -1,0 +1,32 @@
+# Build output and binaries: rebuild from source (see README)
+*.exe
+*.dll
+*.apk
+*.idsig
+launcher/build/
+launcher/tools/
+*.bak-*
+
+# Runtime state and logs
+*.log
+fps/fps.txt
+fps/fps.txt.*
+wallpaper-switcher/state.json
+wallpaper-switcher/switcher.pid
+wallpaper-switcher/usage/
+wallpaper-switcher/phone-video/
+
+# Media (large / personal)
+*.mp4
+*.mkv
+
+# Copies of Macro Deck's own web client, and screenshots used while designing the Gaming page
+gaming/main.js
+gaming/index.html
+gaming/*.png
+
+__pycache__/
+*.pyc
+
+# Signing key (build.sh makes one locally)
+*.keystore
